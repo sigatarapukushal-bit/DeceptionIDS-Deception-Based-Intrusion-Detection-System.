@@ -1,0 +1,2 @@
+# DeceptionIDS-Deception-Based-Intrusion-Detection-System.
+DeceptionIDS is a deception-based intrusion detection system that detects unauthorized access by using traps instead of direct blocking.  It monitors fake sensitive files in honeypot_vault and alerts when they are accessed. It exposes canary URLs (/canary/&lt;token_id>) embedded in decoy content to detect when an attacker opens a hidden resource. 
